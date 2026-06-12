@@ -1,0 +1,5 @@
+{
+  "name": "Checklist de Continuidad Operacional",
+  "description": "An interactive checklist for receiving web developments, ensuring they meet key standards for security, performance, reliability, and operability to promote business resilience.",
+  "requestFramePermissions": []
+}

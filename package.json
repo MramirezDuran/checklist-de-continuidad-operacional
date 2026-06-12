@@ -1,0 +1,16 @@
+{
+  "name": "checklist-continuidad-operacional",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Checklist de Continuidad Operacional - Monorepo",
+  "scripts": {
+    "dev": "concurrently -n frontend,backend -c blue,green \"npm run dev --prefix checklist-de-continuidad-operacional\" \"npm run dev --prefix backend\"",
+    "build": "npm run build --prefix checklist-de-continuidad-operacional && npm run build --prefix backend",
+    "start": "npm run start --prefix backend",
+    "test": "concurrently -n frontend,backend \"npm test --prefix checklist-de-continuidad-operacional\" \"npm test --prefix backend\"",
+    "install:all": "npm install --prefix checklist-de-continuidad-operacional && npm install --prefix backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
